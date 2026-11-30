@@ -94,26 +94,13 @@ document.getElementsByClassName("destaque");
 document.getElementsByTagName("p");
 ```
 
-Resumo:
-
-  -----------------------------------------------------------------------
-  Método                              O que retorna
-  ----------------------------------- -----------------------------------
-  `querySelector()`                   O primeiro elemento que corresponde
-                                      ao seletor
-
-  `querySelectorAll()`                Todos os elementos que correspondem
-                                      ao seletor
-
-  `getElementById()`                  O elemento com o ID informado
-
-  `getElementsByClassName()`          Uma coleção de elementos com a
-                                      classe informada
-
-  `getElementsByTagName()`            Uma coleção de elementos com a tag
-                                      informada
-  -----------------------------------------------------------------------
-
+| Método | O que retorna |
+|---|---|
+| `querySelector()` | O primeiro elemento que corresponde ao seletor. |
+| `querySelectorAll()` | Todos os elementos que correspondem ao seletor. |
+| `getElementById()` | O elemento com o ID informado. |
+| `getElementsByClassName()` | Uma coleção de elementos com a classe informada. |
+| `getElementsByTagName()` | Uma coleção de elementos com a tag informada. |
 Nesta UC, vamos usar bastante `querySelector()` e
 `querySelectorAll()`, porque aceitam seletores CSS e são bastante
 versáteis.
